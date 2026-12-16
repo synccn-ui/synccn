@@ -5,6 +5,15 @@
  */
 export const releases = [
   {
+    date: "2026-12-15",
+    title: "Flow editor, data grid, block editor, app shell and 32 more",
+    changes: [
+      { items: ["data-grid", "flow-editor", "file-explorer", "sankey-chart", "sunburst-chart", "history-panel", "block-editor", "schema-form", "swipe-actions", "bottom-sheet", "video-player", "presence-stack", "save-status"], summary: "New component." },
+      { items: ["artifact-panel", "voice-orb", "suggested-edits"], summary: "New AI component." },
+      { items: ["async-select", "field-array", "duration-input", "timezone-select", "tree-table", "detail-panel", "combo-chart", "resource-timeline", "confirm", "top-loader", "session-timeout", "upload-queue", "app-shell", "page-header", "dashboard-grid", "date-strip", "markdown", "api-playground", "share-sheet", "pull-to-refresh"], summary: "New component." },
+    ],
+  },
+  {
     date: "2026-11-26",
     title: "AI components, developer tools and four new blocks",
     changes: [
