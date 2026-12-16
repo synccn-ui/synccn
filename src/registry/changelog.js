@@ -5,6 +5,15 @@
  */
 export const releases = [
   {
+    date: "2026-12-16",
+    title: "Agent tools, charts, inputs, motion effects and nine new blocks",
+    changes: [
+      { items: ["agent-checkpoints", "agent-inbox", "agent-lanes", "agent-monitor", "agent-tree", "approval-card", "attachments", "autonomy-dial", "away-summary", "decision-card", "email-draft", "fallback-chain", "fan-out-grid", "inline-diff", "memory-panel", "message-actions", "permission-request", "prompt-library", "review-center", "run-controls", "smart-recommendation", "thinking-loader", "trace-waterfall"], summary: "New AI component." },
+      { items: ["app-launcher", "background-beams", "background-boxes", "beacon", "book", "box-reveal", "bullet-chart", "candlestick-chart", "card-stack", "cascader", "checkbox-tree", "click-spark", "clock", "code-editor", "comment-thread", "container-scroll", "cool-mode", "coverflow", "cron-input", "danger-confirm", "direction-aware-hover", "elastic-slider", "evervault-card", "expandable-tabs", "flickering-grid", "flip-clock", "floating-navbar", "floating-panel", "focus-cards", "folder", "glare-card", "glitch-text", "grain", "icon-cloud", "image-trail", "image-zoom", "interactive-hover-button", "keyboard", "knob", "lamp", "leaderboard", "lens", "light-rays", "link-preview", "liquid-glass", "live-cursors", "magnet-lines", "markdown-editor", "marquee-3d", "masked-input", "month-picker", "morphing-text", "moving-border", "multi-step-loader", "neon-card", "notification-stack", "nps-input", "org-chart", "pager", "pointer", "progressive-blur", "pulsating-button", "radial-bar-chart", "radio-cards", "rainbow-button", "range-histogram", "rating-summary", "roadmap", "scatter-chart", "scratch-to-reveal", "scroll-velocity", "segmented-control", "selection-toolbar", "slide-to-confirm", "sparkles-text", "split-button", "starfield", "stateful-button", "sticky-scroll-reveal", "stories", "success-check", "swatch-picker", "swipe-deck", "text-hover-effect", "time-slots", "token-flow", "tracing-beam", "treemap", "true-focus", "typing-indicator", "vanish-input", "video-grid", "voice-input", "waterfall-chart", "wave-text", "wavy-background", "whats-new", "workspace-switcher"], summary: "New component." },
+      { items: ["agent-control", "mail", "team-chat", "file-manager", "landing", "blog-article", "product-page", "status-page", "error-pages"], summary: "New block." },
+    ],
+  },
+  {
     date: "2026-12-15",
     title: "Flow editor, data grid, block editor, app shell and 32 more",
     changes: [

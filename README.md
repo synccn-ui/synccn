@@ -3,7 +3,7 @@
 </p>
 
 <p align="center"><b>Copy it in. Make it yours.</b><br>
-240 accessible React components built on Tailwind CSS. Your code, not a dependency.</p>
+361 accessible React components built on Tailwind CSS. Your code, not a dependency.</p>
 
 <p align="center">
   <a href="https://synccn.com">Website</a> ·
@@ -22,8 +22,8 @@ This repository is the source of the synccn registry: every component, its examp
 
 | | |
 |---|---|
-| **240 components** | Inputs 53 · Display 48 · Overlays 23 · Navigation 15 · Feedback 19 · Motion 34 · Data 35 · AI 13 |
-| **12 blocks** | AI chat, billing, project management, CRM, analytics, developer platform, admin dashboard, dashboard, sign in, pricing, settings, team |
+| **361 components** | Inputs 73 · Display 61 · Overlays 28 · Navigation 20 · Feedback 23 · Motion 75 · Data 45 · AI 36 |
+| **21 blocks** | AI chat, billing, project management, CRM, analytics, developer platform, admin dashboard, dashboard, sign in, pricing, settings, team, agent control center, mail, team chat, file manager, landing page, blog article, product page, status page, error pages |
 | **TypeScript + JavaScript** | Strict TypeScript source, with a generated JavaScript version of every file |
 | **Next.js and Vite** | `"use client"` where needed, SSR-safe portals and media queries |
 | **Accessible** | Keyboard support and ARIA roles on every interactive part, reduced-motion aware |

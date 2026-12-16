@@ -24,6 +24,15 @@ const meta = [
   { slug: "crm", name: "CRM", description: "Pipeline KPIs, a deals table with stage filters, a conversion funnel and a deal inspector with activity and notes.", height: 980 },
   { slug: "settings", name: "Settings", description: "Tabbed profile, notification and appearance settings with unsaved-changes state.", height: 620 },
   { slug: "team", name: "Team members", description: "Invite by email, change roles from a menu and remove with undo.", height: 520 },
+  { slug: "agent-control", name: "Agent control center", description: "Stats, a task inbox, live agent cards, an approval waiting for you, a run trace and autonomy settings.", height: 980 },
+  { slug: "mail", name: "Mail", description: "Folders, a searchable list with unread and labels, a reading pane with reply, and archive, delete, star and mark-unread.", height: 680 },
+  { slug: "team-chat", name: "Team chat", description: "Channels with unread counts, a message list with reactions, a typing indicator and a composer.", height: 640 },
+  { slug: "file-manager", name: "File manager", description: "Sidebar with storage, breadcrumbs, grid and list views, search, multi-select with bulk actions, upload and a details panel.", height: 700 },
+  { slug: "landing", name: "Landing page", description: "Header, hero with a product shot, features, stats, FAQ, call to action and footer.", height: 1500 },
+  { slug: "blog-article", name: "Blog article", description: "Cover, byline, reading time, sticky table of contents, rich body, reactions and previous/next links.", height: 1150 },
+  { slug: "product-page", name: "Product page", description: "Zoomable gallery, colour and size pickers with stock, quantity, add to bag, delivery info and details.", height: 780 },
+  { slug: "status-page", name: "Status page", description: "Overall status, 90-day uptime per service, current and past incidents, and subscribe.", height: 980 },
+  { slug: "error-pages", name: "Error pages", description: "404 with search and links, 500 with retry and support, and a maintenance page with progress.", height: 640 },
 ];
 
 export const blocks = meta.map((m) => ({
